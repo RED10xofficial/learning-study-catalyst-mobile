@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "564770985484",
+    "project_id": "thestudycatalyst-7e011",
+    "storage_bucket": "thestudycatalyst-7e011.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:564770985484:android:75741d35e00ddaafe14029",
+        "android_client_info": {
+          "package_name": "com.studycatalyst.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvYe_WDWII7wBxrRhRhXbcFW3ugn39rLY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
